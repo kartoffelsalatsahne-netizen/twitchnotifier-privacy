@@ -90,3 +90,18 @@ Anfragen können an die oben angegebene Kontaktadresse gerichtet werden.
 Diese Datenschutzerklärung kann angepasst werden, wenn sich die Funktionen von TwitchNotifier oder die zugrunde liegenden Datenverarbeitungen ändern.
 
 Die jeweils aktuelle Fassung wird auf der offiziellen Datenschutzseite von TwitchNotifier veröffentlicht.
+
+### Twitch-Chat
+
+Bei Nutzung der Twitch-Chat-Funktion verarbeitet TwitchNotifier Chatnachrichten und zugehörige Benutzernamen aus dem verbundenen Twitch-Kanal.
+
+Die Anwendung ermöglicht es dem Nutzer:
+
+- bestimmte Chatnutzer über eine Watchlist zu beobachten,
+- Nachrichten bestimmter Nutzer gesondert anzuzeigen,
+- Nachrichten anhand einer vom Nutzer festgelegten Wortliste zu filtern,
+- ausgewählte Chataktivitäten innerhalb der Anwendung anzuzeigen.
+
+Die Verarbeitung erfolgt lokal auf dem Computer des Nutzers. Chatnachrichten können vorübergehend im Arbeitsspeicher der Anwendung gehalten und in der Benutzeroberfläche angezeigt werden.
+
+Eine dauerhafte Speicherung von Chatnachrichten erfolgt nur, sofern eine entsprechende Speicherfunktion tatsächlich aktiviert und implementiert ist.
