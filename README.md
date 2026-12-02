@@ -47,13 +47,17 @@ Bei der Verbindung mit Discord wird eine Webhook-Adresse gespeichert. Diese wird
 
 ## 4. Speicherung und Sicherheit
 
-Die Zugangsdaten werden lokal auf dem Computer des Nutzers gespeichert.
+TwitchNotifier speichert bestimmte Daten lokal auf dem Computer des Nutzers im Windows-Benutzerprofil unter %LocalAppData%\TwitchNotifier.
 
-Für die Verschlüsselung wird Windows Data Protection API (DPAPI) mit dem Geltungsbereich `CurrentUser` verwendet.
+Zugangsdaten:
 
-Dadurch werden die gespeicherten Zugangsdaten an das jeweilige Windows-Benutzerkonto gebunden und nicht im Klartext in den entsprechenden Dateien abgelegt.
+Twitch-Zugriffstokens sowie Facebook-Zugriffstokens und Discord-Webhooks werden mithilfe der Windows Data Protection API (DPAPI) mit dem Geltungsbereich CurrentUser verschlüsselt gespeichert. Dadurch sind diese Daten an das jeweilige Windows-Benutzerkonto gebunden.
 
-Der Betreiber von TwitchNotifier erhält keine zentrale Kopie dieser Zugangsdaten.
+Weitere Anwendungsdaten:
+
+Watchlists, Wortfilter und Social-Media-Einstellungen werden in lokalen JSON-Dateien gespeichert. Diese Dateien werden nicht zusätzlich durch DPAPI verschlüsselt.
+
+Der Betreiber von TwitchNotifier betreibt keinen eigenen zentralen Server zur Speicherung dieser Daten und erhält keine zentrale Kopie der lokal gespeicherten Zugangsdaten oder Anwendungseinstellungen.
 
 ## 5. Weitergabe von Daten an Drittanbieter
 
@@ -67,11 +71,15 @@ Bei diesen Vorgängen gelten zusätzlich die Datenschutzbestimmungen der jeweili
 
 ## 6. Speicherdauer und Löschung
 
-Die Zugangsdaten bleiben lokal gespeichert, bis der Nutzer die jeweilige Verbindung innerhalb von TwitchNotifier trennt oder die gespeicherten Daten anderweitig löscht.
+Die lokal gespeicherten Daten bleiben grundsätzlich erhalten, bis sie vom Nutzer innerhalb der Anwendung entfernt oder die entsprechenden Dateien manuell gelöscht werden.
 
-Bei einer Trennung werden die zugehörigen lokal gespeicherten Zugangsdaten gelöscht.
+Zugangsdaten können über die jeweiligen Trennungs- und Löschfunktionen der Anwendung entfernt werden. Watchlists, Wortfilter und Social-Media-Einstellungen werden entsprechend den verfügbaren Funktionen verwaltet.
 
-Bereits an Facebook oder Discord übermittelte Beiträge und Nachrichten werden dadurch nicht automatisch gelöscht.
+Beim regulären Beenden der Anwendung werden die genannten Dateien nicht automatisch gelöscht.
+
+Bereits an Facebook oder Discord übermittelte Beiträge und Nachrichten werden durch das Entfernen lokaler Zugangsdaten oder Einstellungen nicht automatisch gelöscht.
+
+Eine Deinstallation der Anwendung garantiert nicht automatisch die Entfernung der lokal gespeicherten Daten.
 
 ## 7. Rechte der Nutzer
 
