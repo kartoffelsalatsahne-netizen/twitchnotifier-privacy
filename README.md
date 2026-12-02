@@ -105,3 +105,17 @@ Die Anwendung ermöglicht es dem Nutzer:
 Die Verarbeitung erfolgt lokal auf dem Computer des Nutzers. Chatnachrichten können vorübergehend im Arbeitsspeicher der Anwendung gehalten und in der Benutzeroberfläche angezeigt werden.
 
 Eine dauerhafte Speicherung von Chatnachrichten erfolgt nur, sofern eine entsprechende Speicherfunktion tatsächlich aktiviert und implementiert ist.
+
+### Weitere lokal gespeicherte Anwendungsdaten
+
+Neben den Zugangsdaten speichert TwitchNotifier bestimmte Anwendungseinstellungen lokal auf dem Computer des Nutzers.
+
+Dazu gehören insbesondere:
+
+- Watchlists mit den Twitch-Benutzernamen der beobachteten Personen
+- Vom Nutzer festgelegte Wortfilter und Whitelists
+- Weitere gespeicherte Einstellungen der Anwendung, sofern vorhanden
+
+Diese Daten bleiben gespeichert, bis der Nutzer sie innerhalb der Anwendung entfernt oder die entsprechenden lokalen Dateien löscht.
+
+Die gespeicherten Watchlists und Filter dienen ausschließlich der vom Nutzer gewünschten Überwachung und Filterung von Twitch-Chataktivitäten.
